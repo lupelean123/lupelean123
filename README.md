@@ -37,7 +37,7 @@ Here you'll find projects related to data analysis, data visualization and busin
 
 ### 🤝 Let's Connect!
 
-- 💼 [LinkedIn](TU_LINKEDIN)
+- 💼 [LinkedIn](www.linkedin.com/in/leo-lupe-98b1563a6)
 
 ---
 
